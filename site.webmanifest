@@ -1,0 +1,25 @@
+{
+  "name": "SOLSTICE — An Original Sci-Fi Series by Frinaa",
+  "short_name": "SOLSTICE",
+  "description": "An original science-fiction series by Frinaa, aboard the VSS Vesperlyte.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#04060f",
+  "theme_color": "#5b8cff",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
